@@ -1,0 +1,27 @@
+{
+  "name": "DevPulse JSON Schema, Zod & Pydantic Studio",
+  "base_url": "https://allengoldon.github.io/json-schema-zod-studio",
+  "built_at": "2026-12-09T09:41:56.675989+00:00",
+  "page_count": 8,
+  "file_count": 18,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "c2792addda0d53a17c4b8d631f87c31579bdb804d598f5da7c05e9211a98c811",
+    "_headers": "c031a709bcb856c3231d22ab32b05d3befa23241a3ab4469760799061339a2f8",
+    "about/index.html": "0cd07fc0d9b62b658d2166845010ef36ff68be0cda1a1df69f76c42d507a56a3",
+    "assets/app.js": "cc28280d12bba83a1f97cedea9a4946e9a38a29f6ec5b0ae8ffa256853c7b57a",
+    "assets/icon.svg": "45c28304f7a26e55c05c9020db079c9a0d62742c22ef3421039ea7a906aecae6",
+    "assets/schema-engine.js": "026b13603a40ae59dc92610233c53aca535ab371b66fc45032d80f84f1c60530",
+    "assets/styles.css": "323ef8c1f876e7e17ba96b9bd2da8e62f2925588de4830f0e6420e59ebcc144e",
+    "contact/index.html": "0dd159bf069670920b5ea7d144e4ce690c5f8d02336a9a368af2785dfd3cf7a0",
+    "index.html": "6e2752b5e71aca6d7ef95e008275a5f9a712f94a7e7aea11b778744b422c9c0f",
+    "llms.txt": "9ff489483ebf451598ae87f3a633cba67d687b29edf125163cf77ae634d44f03",
+    "manifest.webmanifest": "61198764fc557c253a6175f4aa60390cb846712b104146a7fb2bd22c244ec72e",
+    "privacy/index.html": "17e70801ad4e1827f5e3c4c045582b6c423df16a16715d65a72a3284e43e1883",
+    "robots.txt": "221627dc5b79926dc3806dae4665904aa4b67cdb5dd7b87569d463cca6ced7b7",
+    "sitemap.xml": "de0e7a3363da126019dfa266daf8e3ccf22475e39f74a34725ed1f8b27cd8eb4",
+    "tools/json-to-pydantic-schema/index.html": "1c48006abf4e8e513c1fd68419d5a01842999c880704a28063e33e1c5b52fe6d",
+    "tools/json-to-typescript-zod/index.html": "52d815e8df5ab68e4212655862b891c64b71171c972b4a1aa9968568b4e9b9a7",
+    "tools/json-toon-token-estimator/index.html": "4f7770520af99538588aff267db171fee0da1e647ee7aa87286609decd3ab865"
+  }
+}

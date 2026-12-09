@@ -1,0 +1,17 @@
+{
+  "name": "DevPulse JSON Schema, Zod & Pydantic Studio",
+  "short_name": "JSON Schema & Zod Studio",
+  "description": "Zero-Upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & LLM Token / TOON Compactness Studio",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# DevPulse JSON Schema, Zod & Pydantic Studio
+
+> Zero-Upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & LLM Token / TOON Compactness Studio. 100% browser-local execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Zero-Upload Tools
+
+- [JSON & YAML to TypeScript & Zod Generator](https://allengoldon.github.io/json-schema-zod-studio/tools/json-to-typescript-zod/): Convert JSON or subset-YAML payloads into nested TypeScript interfaces and strict Zod schemas with z.infer types.
+- [JSON & YAML to Pydantic v2 & JSON Schema 2020-12](https://allengoldon.github.io/json-schema-zod-studio/tools/json-to-pydantic-schema/): Generate dependency-ordered Python Pydantic v2 BaseModel classes and Draft-2020-12 JSON Schema ($defs, required, formats).
+- [JSON Payload Size, LLM Token Cost & TOON Studio](https://allengoldon.github.io/json-schema-zod-studio/tools/json-toon-token-estimator/): Measure UTF-8 size, JSON structural overhead, GPT/Claude/Gemini/DeepSeek token cost, and TOON compactness savings.
+
+## Related DevPulse Studios & Commercial Kits
+
+- [DevPulse OpenAPI Diff Studio](https://allengoldon.github.io/openapi-diff-studio/): Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook breaking-change diff checker.
+- [DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Zero-upload MCP config generator & JSON validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline.
+- [API Changelog & Breaking Monitor MCP (Apify Flagship #1)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): 24/7 OpenAPI/Swagger drift & changelog monitor with Hosted MCP.
+- [MCP Production Starter Kit ($29/$49)](https://havsoul.gumroad.com/l/mcp-production-starter-kit): Zero-dependency Python JSON-RPC 2.0 MCP server template with strict schema validation & SSRF hardening.
+- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all 4 flagship kits + Unified Audit Runner + All Apify MCP bridges.

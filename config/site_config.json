@@ -1,0 +1,119 @@
+{
+  "site": {
+    "name": "DevPulse JSON Schema, Zod & Pydantic Studio",
+    "short_name": "JSON Schema & Zod Studio",
+    "tagline": "Zero-Upload JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2 & LLM Token / TOON Compactness Studio",
+    "base_url": "https://allengoldon.github.io/json-schema-zod-studio",
+    "repo_url": "https://github.com/allengoldon/json-schema-zod-studio",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "featured_products": [
+    {
+      "id": "mcp-production-starter-kit",
+      "badge": "B2B Kit · Zero Dependencies ($29/$49)",
+      "title": "MCP Production Starter Kit",
+      "description": "Ship production JSON-RPC 2.0 MCP servers with strict input/output schemas, SSRF-hardened networking, stdio + HTTP bridges, and automated schema validation tests.",
+      "url": "https://havsoul.gumroad.com/l/mcp-production-starter-kit",
+      "cta_label": "Get MCP Starter Kit ($29 / $49) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "Flagship Bundle · Save 60%+ ($99/$149)",
+      "title": "DevPulse All-Access B2B & MCP Bundle",
+      "description": "Unlock complete source code for all 4 flagship kits (MCP Production Starter Kit, OpsGuard, AI GEO Agency Kit, DevSecOps Pack) + Unified Audit Runner + All Apify MCP bridges.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access Bundle ($99 / $149) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "api-changelog-breaking-monitor",
+      "badge": "Flagship Apify Actor #1 + Hosted MCP",
+      "title": "API Changelog & Breaking Monitor MCP",
+      "description": "Monitor 24/7 OpenAPI/Swagger schema drift, GitHub Releases, and breaking payload changes with ETag/304 caching and Hosted MCP for Claude, Cursor & CI/CD.",
+      "url": "https://apify.com/devpulse_labs/api-changelog-breaking-monitor",
+      "secondary_url": "https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor",
+      "github_url": "https://github.com/allengoldon/api-changelog-breaking-monitor",
+      "cta_label": "Run Apify Flagship #1 on Cloud →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "openapi-diff-studio",
+      "badge": "Free Sister Studio · Zero-Upload",
+      "title": "DevPulse OpenAPI & Schema Diff Studio",
+      "description": "Compare two OpenAPI 3.x / Swagger 2.0 specs, JSON Schemas, or live webhook payloads in-browser with breaking-change rules and BREAKING-CHANGES.md export.",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "secondary_url": "https://allengoldon.github.io/mcp-config-studio/",
+      "secondary_label": "MCP Config Studio →",
+      "cta_label": "Open OpenAPI Diff Studio →",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "json-to-typescript-zod",
+      "tab_id": "ts_zod",
+      "default_tab": "zod",
+      "nav_label": "TypeScript & Zod",
+      "seo_title": "JSON & YAML to TypeScript Interfaces and Zod Schema Generator (Zero-Upload)",
+      "h1": "JSON & YAML to TypeScript Interfaces & Zod Schema Generator",
+      "description": "Convert JSON or subset-YAML payloads into strict TypeScript interfaces and Zod validation schemas with email, UUID, URL, and ISO datetime inference 100% locally in your browser.",
+      "intro": "Paste any JSON or YAML payload below to generate production-ready Zod schemas (with z.infer types) and nested TypeScript interfaces locally with connect-src 'none'."
+    },
+    {
+      "slug": "json-to-pydantic-schema",
+      "tab_id": "pydantic_schema",
+      "default_tab": "pydantic",
+      "nav_label": "Pydantic v2 & JSON Schema",
+      "seo_title": "JSON & YAML to Pydantic v2 BaseModel & JSON Schema Draft-2020-12 Generator",
+      "h1": "JSON & YAML to Pydantic v2 BaseModel & JSON Schema Draft-2020-12",
+      "description": "Infer strict JSON Schema Draft-2020-12 ($defs, formats, required arrays) and Python Pydantic v2 BaseModel classes with ConfigDict(extra='forbid') directly in browser memory.",
+      "intro": "Generate dependency-ordered Python Pydantic v2 BaseModel classes (with Field aliases and EmailStr/UUID/datetime typing) alongside Draft-2020-12 JSON Schema."
+    },
+    {
+      "slug": "json-toon-token-estimator",
+      "tab_id": "toon_tokens",
+      "default_tab": "toon",
+      "nav_label": "LLM Token & TOON Preview",
+      "seo_title": "JSON Payload Size, LLM Context Token Cost & TOON Compactness Studio",
+      "h1": "JSON Payload Size, LLM Token Cost & TOON Compactness Studio",
+      "description": "Measure UTF-8 JSON payload size, structural punctuation overhead, GPT/Claude/Gemini/DeepSeek context costs, and live TOON (Token-Oriented Object Notation) token savings.",
+      "intro": "Inspect how much of your JSON prompt budget goes to structural braces and repeated keys, compare LLM input costs across frontier models, and preview compact TOON encoding."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "DevPulse OpenAPI Diff Studio",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "summary": "Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook payload breaking-change diff checker."
+    },
+    {
+      "name": "DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Zero-upload multi-client MCP Config Generator & JSON Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "DevPulse GEO Tools",
+      "url": "https://allengoldon.github.io/llms-txt-geo-tools/",
+      "summary": "Zero-upload llms.txt generator, 14-bot AI robots.txt policy builder, and Schema.org @graph validator."
+    },
+    {
+      "name": "ZeroUpload Micro-Tools Hub",
+      "url": "https://allengoldon.github.io/zeroupload-micro-tools/",
+      "summary": "6 privacy-first browser suites: JSON/CSV/Diff, Cron simulator, Regex extractor, Canvas compressor, PDF builder, and JWT decoder."
+    },
+    {
+      "name": "DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "In-browser e-commerce margin/VAT calculator (EN/JA/DE), CSV/JSON/Markdown converter, local CSV auditor, and Cron/Regex lab."
+    },
+    {
+      "name": "MarginLedger Tools",
+      "url": "https://allengoldon.github.io/marginledger-tools/",
+      "summary": "Client-side cross-border landed cost, VAT/duty, dimensional weight, FBA/Shopify net margin, and multi-currency SKU matrix."
+    }
+  ]
+}
