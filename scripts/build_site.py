@@ -166,6 +166,40 @@ def render_workbench_html(default_tab: str = "zod") -> str:
   </section>"""
 
 
+def render_result_compare_strip() -> str:
+    return """  <aside class="dp-compare-strip" aria-label="Free Schema and Token Studio vs Production MCP and Guardian Kits">
+    <div class="dp-compare-head">
+      <span class="dp-compare-kicker">Free Browser Converter vs. Production MCP, OpenAPI &amp; FinOps Toolkits</span>
+      <span class="dp-compare-anchor">One-time purchase · Zero recurring SaaS · All-Access Bundle $99 Solo / $149 Agency</span>
+    </div>
+    <div class="dp-compare-grid">
+      <div class="dp-compare-col">
+        <h3>Free Browser Studio ($0 · Right Here)</h3>
+        <p>Single-payload JSON/YAML to Draft-2020-12 JSON Schema, TypeScript, Zod, Pydantic v2, and TOON token savings estimator strictly offline (<code>connect-src 'none'</code>).</p>
+      </div>
+      <div class="dp-compare-col dp-compare-col-pro">
+        <h3>MCP Starter Kit ($29 / $49) &amp; Guardian Pro ($29 / $59)</h3>
+        <p>Zero-dependency Python &amp; TypeScript JSON-RPC 2.0 MCP server templates with SSRF DNS pinning, VS Code OpenAPI breaking-change diagnostics, and printable CFO FinOps dossiers.</p>
+      </div>
+    </div>
+    <div class="dp-compare-actions">
+      <a class="dp-compare-btn dp-compare-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Printable FinOps CFO Dossier</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/mcp-production-starter-kit" target="_blank" rel="sponsored noopener noreferrer">MCP Starter Kit ($29 / $49)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro" target="_blank" rel="sponsored noopener noreferrer">Guardian Pro ($29 / $59)</a>
+      <a class="dp-compare-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="sponsored noopener noreferrer">All-Access Bundle ($99 / $149)</a>
+    </div>
+    <div class="dp-compare-guides">
+      <strong>Interactive Sandboxes &amp; Engineering Playbooks:</strong>
+      <a href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF &amp; DNS Pinning Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html" target="_blank" rel="noopener noreferrer">OpenAPI CI PR Gate Guide</a> ·
+      <a href="https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html" target="_blank" rel="noopener noreferrer">LLM FinOps &amp; Caching CFO Guide</a> ·
+      <a href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a> ·
+      <a href="https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html" target="_blank" rel="noopener noreferrer">CSV Auditor Sandbox</a> ·
+      <a href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks →</a>
+    </div>
+  </aside>"""
+
+
 def render_ctas_section(products: list[dict[str, Any]]) -> str:
     cards: list[str] = []
     for item in products:
@@ -350,7 +384,10 @@ def render_shell(
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live FinOps CFO Dossier</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/mcp-production-starter-kit" target="_blank" rel="noopener noreferrer">MCP Production Starter Kit ($29 / $49)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF Production Guide</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html" target="_blank" rel="noopener noreferrer">Dockerfile &amp; KEV Sandbox</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/index.html" target="_blank" rel="noopener noreferrer">All 8 Playbooks</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
       </div>
     </section>
@@ -392,6 +429,7 @@ def build_home_body(cfg: dict[str, Any]) -> str:
     </div>
   </section>""",
             render_workbench_html("zod"),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_feature_matrix(),
             render_sister_sites_section(cfg["sister_sites"]),
@@ -407,6 +445,7 @@ def build_tool_page_body(cfg: dict[str, Any], tool: dict[str, Any]) -> str:
     <p>{html.escape(tool['intro'])}</p>
   </section>""",
             render_workbench_html(tool["default_tab"]),
+            render_result_compare_strip(),
             render_ctas_section(cfg["featured_products"]),
             render_feature_matrix(),
         ]
@@ -536,7 +575,7 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
     home_ld = [
         {
             "@context": "https://schema.org",
-            "@type": "WebApplication",
+            "@type": "SoftwareApplication",
             "name": site["name"],
             "url": home_canonical,
             "applicationCategory": "DeveloperApplication",
@@ -544,7 +583,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
             "description": site["tagline"],
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
             "publisher": {"@type": "Organization", "name": site["author"]},
-        }
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Does DevPulse JSON Schema, Zod & Pydantic Studio upload pasted JSON or YAML payloads?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No. Strict Content-Security-Policy default-src 'none'; connect-src 'none' guarantees every schema inference, format detection, and LLM token cost calculation stays inside local browser memory.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "What is TOON compactness and how much prompt token spend can it save?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "TOON (Token-Oriented Object Notation) removes repeated JSON keys across homogeneous arrays, typically cutting prompt token counts by 30% to 55% on batched tool outputs and MCP payloads.",
+                    },
+                },
+            ],
+        },
     ]
     write_text(
         dist / "index.html",
@@ -574,7 +635,29 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
                 "operatingSystem": "Any",
                 "description": tool["description"],
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-            }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"Does {tool['nav_label']} work offline without sending proprietary payloads?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. All JSON/YAML parsing, AST merging, and token cost estimation run strictly in your local browser tab under connect-src 'none'.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How can I enforce schema breaking-change gates and MCP guardrails in CI?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Pair this studio with our free DevPulse AI-Ready PR Gate on GitHub Marketplace, the MCP Production Starter Kit ($29/$49), or DevPulse Guardian Pro ($29/$59).",
+                        },
+                    },
+                ],
+            },
         ]
         write_text(
             dist / "tools" / tool["slug"] / "index.html",
@@ -643,7 +726,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         ),
     )
 
-    sitemap_entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in sitemap_urls)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    sitemap_entries = "\n".join(
+        f"  <url><loc>{html.escape(u)}</loc><lastmod>{today}</lastmod></url>" for u in sitemap_urls
+    )
     write_text(
         dist / "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -660,6 +746,10 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         "User-agent: ChatGPT-User\nAllow: /\n\n"
         "User-agent: PerplexityBot\nAllow: /\n\n"
         "User-agent: Claude-SearchBot\nAllow: /\n\n"
+        "User-agent: Claude-Web\nAllow: /\n\n"
+        "User-agent: Google-Extended\nAllow: /\n\n"
+        "User-agent: GPTBot\nAllow: /\n\n"
+        "User-agent: ClaudeBot\nAllow: /\n\n"
         f"Sitemap: {base_url}/sitemap.xml\n"
     )
     write_text(dist / "robots.txt", robots_content)
@@ -671,12 +761,20 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
         f"- [JSON & YAML to TypeScript & Zod Generator]({base_url}/tools/json-to-typescript-zod/): Convert JSON or subset-YAML payloads into nested TypeScript interfaces and strict Zod schemas with z.infer types.\n"
         f"- [JSON & YAML to Pydantic v2 & JSON Schema 2020-12]({base_url}/tools/json-to-pydantic-schema/): Generate dependency-ordered Python Pydantic v2 BaseModel classes and Draft-2020-12 JSON Schema ($defs, required, formats).\n"
         f"- [JSON Payload Size, LLM Token Cost & TOON Studio]({base_url}/tools/json-toon-token-estimator/): Measure UTF-8 size, JSON structural overhead, GPT/Claude/Gemini/DeepSeek token cost, and TOON compactness savings.\n\n"
-        "## Related DevPulse Studios & Commercial Kits\n\n"
+        "## Interactive Sandboxes, Playbooks & White-Label Previews\n\n"
+        "- [Live White-Label AI FinOps CFO & Provider SLA Dossier Preview](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html): Interactive Print-to-PDF executive FinOps deliverable.\n"
+        "- [DevSecOps Dockerfile & CISA KEV 4-Tier SLA Sandbox](https://allengoldon.github.io/demos/devsecops-dockerfile-kev-sandbox.html): Zero-upload Dockerfile supply-chain linter with SARIF 2.1.0 export.\n"
+        "- [Local CSV & Invoice Auditor Sandbox](https://allengoldon.github.io/demos/local-csv-invoice-auditor-sandbox.html): Zero-upload browser CSV duplicate and formula-injection auditor.\n"
+        "- [MCP Server SSRF & DNS Pinning Production Guide](https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html): Hardened Python 3.9+ MCP security playbook.\n"
+        "- [OpenAPI Breaking-Change CI PR Gate Guide](https://allengoldon.github.io/guides/openapi-breaking-change-ci-pr-gate-guide.html): Automated schema drift defense guide.\n"
+        "- [DevPulse Technical Playbooks Directory (8 Guides)](https://allengoldon.github.io/guides/index.html): Complete index of DevSecOps, FinOps, GEO, MCP, and E-Invoice engineering playbooks.\n\n"
+        "## Related DevPulse Studios, 23 Live Apify MCPs & Commercial Kits\n\n"
         "- [DevPulse OpenAPI Diff Studio](https://allengoldon.github.io/openapi-diff-studio/): Zero-upload OpenAPI 3.x, Swagger 2.0, JSON Schema & Webhook breaking-change diff checker.\n"
         "- [DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Zero-upload MCP config generator & JSON validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline.\n"
-        "- [API Changelog & Breaking Monitor MCP (Apify Flagship #1)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): 24/7 OpenAPI/Swagger drift & changelog monitor with Hosted MCP.\n"
-        "- [MCP Production Starter Kit ($29/$49)](https://havsoul.gumroad.com/l/mcp-production-starter-kit): Zero-dependency Python JSON-RPC 2.0 MCP server template with strict schema validation & SSRF hardening.\n"
-        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for all 4 flagship kits + Unified Audit Runner + All Apify MCP bridges.\n"
+        "- [API Changelog & Breaking Monitor MCP (1 of 23 Live Apify MCPs)](https://apify.com/devpulse_labs/api-changelog-breaking-monitor): 24/7 OpenAPI/Swagger drift & changelog monitor with Hosted MCP.\n"
+        "- [MCP Production Starter Kit ($29 Starter / $49 Pro)](https://havsoul.gumroad.com/l/mcp-production-starter-kit): Zero-dependency Python & TypeScript JSON-RPC 2.0 MCP server templates with strict schema validation & SSRF hardening.\n"
+        "- [DevPulse MCP & OpenAPI Guardian Pro ($29 Solo / $59 Team)](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro): VS Code / Cursor diagnostics for OpenAPI diffing, security headers & 24 MCP presets.\n"
+        "- [DevPulse All-Access B2B & MCP Bundle ($99 Solo / $149 Agency)](https://havsoul.gumroad.com/l/devpulse-all-access-bundle): Complete source code for flagship kits + Unified Audit Runner + All-23 Apify MCP bridges.\n"
     )
     write_text(dist / "llms.txt", llms_content)
 
